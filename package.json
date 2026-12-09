@@ -1,0 +1,8 @@
+{
+  "name": "c1-e4-sample",
+  "private": true,
+  "version": "0.1.0",
+  "scripts": {
+    "test": "node scripts/check.js"
+  }
+}
